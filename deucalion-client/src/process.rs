@@ -23,7 +23,8 @@ use winapi::{
 };
 
 pub fn find_all_pids_by_name(target_exe: &str) -> Vec<usize> {
-    let mut system = sysinfo::System::new();
+    let mut system = sysinfo::System::new()
+        .expect("Failed to initialize sysinfo System");
     system.refresh_processes(ProcessesToUpdate::All, true);
     system
         .processes()
