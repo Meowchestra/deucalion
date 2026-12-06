@@ -9,6 +9,6 @@ fn main() -> Result<()> {
 
     let git2 = Git2::builder().sha(true).dirty(false).build();
 
-    Emitter::default().add_instructions(&git2)?.emit()?;
+    Emitter::default().default_on_error().add_instructions(&git2)?.emit()?;
     Ok(())
 }

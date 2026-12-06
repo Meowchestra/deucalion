@@ -1,22 +1,21 @@
 
 [package]
 name = "deucalion-extras"
-version = "1.5.0"
+version = "1.5.1"
 authors = ["ff14wed"]
 edition = "2021"
 license = "GPL-3.0"
 description = "Various utilities for manual validation of deucalion."
-homepage = "https://github.com/ff14wed/deucalion"
 repository = "https://github.com/ff14wed/deucalion"
 readme = "README.md"
 keywords = ["ffxiv", "windows", "dll-injection", "dll"]
 
 [dependencies]
 deucalion = { path = "../deucalion" }
-tokio = { version = "1.53.0", features = ["rt", "macros"] }
-tokio-util = { version = "0.7.18", features = ["codec", "compat"] }
+tokio = { version = "1.54", features = ["rt", "macros"] }
+tokio-util = { version = "0.7", features = ["codec", "compat"] }
 futures = "0.3"
-anyhow = "1.0"
+anyhow = "1"
 log = "0.4"
 simplelog = "0.12"
 pelite = "0.10"

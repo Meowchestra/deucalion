@@ -1,12 +1,11 @@
 [package]
 name = "deucalion"
-version = "1.5.0"
+version = "1.5.1"
 authors = ["ff14wed"]
 edition = "2024"
 build = "build.rs"
 license = "GPL-3.0"
 description = "High-performance Windows library for capturing decoded FFXIV packets."
-homepage = "https://github.com/ff14wed/deucalion"
 repository = "https://github.com/ff14wed/deucalion"
 readme = "../README.md"
 keywords = ["ffxiv", "windows", "dll-injection", "dll"]
@@ -25,7 +24,7 @@ name = "deucalion"
 crate-type = ["rlib", "dylib"]
 
 [dependencies]
-tokio = { version = "1.53.0", features = [
+tokio = { version = "1.54", features = [
   "io-util",
   "sync",
   "rt",
@@ -34,21 +33,20 @@ tokio = { version = "1.53.0", features = [
   "time",
   "macros",
 ] }
-tokio-util = { version = "0.7.18", features = ["codec", "compat"] }
+tokio-util = { version = "0.7", features = ["codec", "compat"] }
 futures = "0.3"
-anyhow = "1.0"
-thiserror = "2.0.18"
+anyhow = "1"
+thiserror = "2"
 bytes = "1"
-stream-cancel = "0.8.2"
+stream-cancel = "0.8"
 log = "0.4"
 simplelog = "0.12"
 retour = { version = "0.4.0-alpha.4", features = ["static-detour"] }
-parking_lot = "0.12"
+parking_lot = "0.13"
 pelite = "0.10"
 memchr = "2"
-binary-layout = "4.0"
-dirs = "7.0"
-strum = "0.28"
+binary-layout = "4"
+dirs = "7"
 strum_macros = "0.28"
 crossbeam-channel = "0.5"
 
@@ -66,9 +64,9 @@ winapi = { version = "0.3", features = [
 
 [dev-dependencies]
 ntest = "0.10"
-rand = "0.10.2"
+rand = "0.10"
 
 [build-dependencies]
 winres = "0.1"
-anyhow = "1.0"
+anyhow = "1"
 vergen-git2 = { version = "10", features = ["build"] }
