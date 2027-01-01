@@ -24,7 +24,7 @@ name = "deucalion"
 crate-type = ["rlib", "dylib"]
 
 [dependencies]
-tokio = { version = "1.54", features = [
+tokio = { version = "1.55", features = [
   "io-util",
   "sync",
   "rt",

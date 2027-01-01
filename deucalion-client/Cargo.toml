@@ -13,7 +13,7 @@ keywords = ["ffxiv", "windows", "dll-injection", "dll"]
 [dependencies]
 dll-syringe = "0.18"
 deucalion = { path = "../deucalion" }
-tokio = { version = "1.54", features = ["io-util", "sync", "rt"] }
+tokio = { version = "1.55", features = ["io-util", "sync", "rt"] }
 tokio-util = { version = "0.7", features = ["codec", "compat"] }
 tokio-retry = "0.3"
 futures = "0.3"
